@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sélection IA de Cédric</title>
+    <link>https://github.com/senseicoder/flux-podcasts</link>
+    <description>Flux curé : épisodes choisis de podcasts français sur l'intelligence artificielle. Sélection manuelle selon les sujets d'intérêt du moment (agents, coûts, évaluation, qualité). Les fichiers audio sont hébergés par leurs éditeurs d'origine.</description>
+    <language>fr</language>
+    <itunes:author>Curation Juiz</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <atom:link href="https://raw.githubusercontent.com/senseicoder/flux-podcasts/main/podcast-ia-cedric.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Tue, 14 Jul 2026 22:10:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[Comptoir IA] Mon métier, c'est de déslopper l'IA — Ben Issen, designer à San Francisco</title>
+      <description>Qualité vs slop : un designer dans « le réacteur » de l'IA à San Francisco. Source : Comptoir IA (Nicolas Guyon), épisode du 14/07/2026.</description>
+      <pubDate>Tue, 14 Jul 2026 06:00:00 GMT</pubDate>
+      <guid isPermaLink="false">cur-comptoir-desslopper-20260714</guid>
+      <enclosure url="https://sphinx.acast.com/p/open/s/64d7fb0db4d0da0010a2f09d/e/6a5536663e018503d63d0f07/media.mp3" length="61638530" type="audio/mpeg"/>
+    </item>
+
+    <item>
+      <title>[Comptoir IA] Oubliez le prompt engineering : place au HARNAIS — Flavien Chervet</title>
+      <description>Le harnais d'agents plutôt que le prompt : la théorisation de la pratique agentique. Source : Comptoir IA, épisode du 25/06/2026.</description>
+      <pubDate>Thu, 25 Jun 2026 06:00:00 GMT</pubDate>
+      <guid isPermaLink="false">cur-comptoir-harnais-20260625</guid>
+      <enclosure url="https://sphinx.acast.com/p/open/s/64d7fb0db4d0da0010a2f09d/e/6a3bbb695bb8a79968b3851e/media.mp3" length="65923866" type="audio/mpeg"/>
+    </item>
+
+    <item>
+      <title>[Génération IA] Comment gérer le coût de l'IA pour une entreprise ? — Benjamin Drighès</title>
+      <description>Tokens, modèles frontier, agents de code, workflows agentiques : maîtriser la facture. Source : Génération IA, épisode du 18/06/2026.</description>
+      <pubDate>Thu, 18 Jun 2026 20:35:13 GMT</pubDate>
+      <guid isPermaLink="false">cur-generation-cout-20260618</guid>
+      <enclosure url="https://content.rss.com/episodes/326818/2925991/generation-ia/2026_06_18_20_15_08_4cd4716a-5e86-4c48-add2-9d2d36269deb.mp3" length="61646260" type="audio/mpeg"/>
+    </item>
+
+    <item>
+      <title>[I.A. Café] Fable 5 et Mythos 5 — Le récit du « Kill switch »</title>
+      <description>Regard académique québécois sur l'actualité des modèles et la politique qui les encadre. Source : I.A. Café, épisode 137 du 25/06/2026.</description>
+      <pubDate>Thu, 25 Jun 2026 05:00:00 GMT</pubDate>
+      <guid isPermaLink="false">cur-iacafe-137-20260625</guid>
+      <enclosure url="https://www.buzzsprout.com/1431712/episodes/19385674-episode-137-fable-5-et-mythos-5-le-recit-du-kill-switch.mp3" length="47017824" type="audio/mpeg"/>
+    </item>
+
+    <item>
+      <title>[Génération IA] Comment évaluer une IA ? — Stéphane Collot (ex-Meta)</title>
+      <description>Évaluation des modèles par un expert du machine learning — écho direct aux process de revue et d'OKR. Source : Génération IA, épisode du 27/05/2026.</description>
+      <pubDate>Wed, 27 May 2026 17:01:28 GMT</pubDate>
+      <guid isPermaLink="false">cur-generation-eval-20260527</guid>
+      <enclosure url="https://content.rss.com/episodes/326818/2863437/generation-ia/2026_05_27_16_57_29_fc96f89e-59f1-4830-9665-1129272d7ced.mp3" length="58274970" type="audio/mpeg"/>
+    </item>
+
+  </channel>
+</rss>
