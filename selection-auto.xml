@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sélection automatique de Cédric</title>
+    <link>https://github.com/senseicoder/flux-podcasts</link>
+    <description>Épisodes de podcasts publics triés automatiquement selon mes centres d'intérêt (interets.md). Les fichiers audio sont hébergés par leurs éditeurs d'origine.</description>
+    <language>fr</language>
+    <itunes:author>Curation Juiz</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <atom:link href="https://raw.githubusercontent.com/senseicoder/flux-podcasts/main/selection-auto.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 03 Dec 2026 08:21:22 +0000</lastBuildDate>
+
+    <item>
+      <title>[Génération IA] L'IA va-t-elle tuer le métier de développeur ? (avec Bruno Pérez)</title>
+      <description>Note 8/10 — Orchestration d'agents, software factories, harness et dépendance aux fournisseurs, avec le point de vue d'un CEO de dev : très proche des centres d'intérêt.. Source : Génération IA. L'IA va-t-elle tuer le métier de développeur ? Pas encore. Mais le métier tel qu'on le connaît est en train de disparaître. J'en parle avec Bruno Pérez, CEO de Manifest et développeur pendant 15 ans chez Buddyweb, l'agence qu'il a cofondée. On parle des software factories, des vibe coders, des compétences qui restent quand le code est « résolu », de la charge mentale de ceux qui orchestrent des agents, du paradoxe de Jevons, de la culture « AI-pilled » de la Silicon Valley, de la dépendance aux fournisseurs d'IA et des harness. Site du podcast : https://generationia.xyz</description>
+      <pubDate>Tue, 01 Dec 2026 09:57:10 +0000</pubDate>
+      <guid isPermaLink="false">Génération IA::b8b16661-07d4-432c-aab3-6a3596614fa7</guid>
+      <enclosure url="https://content.rss.com/episodes/326818/3372572/generation-ia/2026_12_01_09_56_47_7aab08f1-272e-43d1-908d-a3c101dbc3a4.mp3" length="53030099" type="audio/mpeg"/>
+      <itunes:duration>3314</itunes:duration>
+    </item>
+  </channel>
+</rss>

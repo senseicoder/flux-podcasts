@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Podcast de test</title>
+    <item>
+      <title>Les agents de code en production</title>
+      <description><![CDATA[<p>Retour d'expérience sur un <b>harnais</b> d'agents &amp; leur coût.</p>]]></description>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ep-agents</guid>
+      <enclosure url="https://exemple.org/agents.mp3?a=1&amp;b=2" length="1234" type="audio/mpeg"/>
+      <itunes:duration>00:42:00</itunes:duration>
+    </item>
+    <item>
+      <title>Levée de fonds record</title>
+      <description>Une start-up lève 1 milliard.</description>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>ep-levee</guid>
+      <enclosure url="https://exemple.org/levee.mp3" length="99" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Vieil épisode sur les agents</title>
+      <description>Agents, harnais, coût.</description>
+      <pubDate>Mon, 01 Jun 2026 06:00:00 GMT</pubDate>
+      <guid>ep-vieux</guid>
+      <enclosure url="https://exemple.org/vieux.mp3" length="1" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Bande-annonce sans audio</title>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>ep-sans-audio</guid>
+    </item>
+  </channel>
+</rss>
