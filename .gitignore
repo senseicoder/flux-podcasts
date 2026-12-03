@@ -1,0 +1,3 @@
+*.tmp
+maj-flux.log
+__pycache__/
